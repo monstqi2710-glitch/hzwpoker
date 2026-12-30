@@ -8,3 +8,8 @@ Payload/
 
 android/
 *.apk
+
+desktop/node_modules/
+desktop/dist/
+desktop/www/
+*.exe
