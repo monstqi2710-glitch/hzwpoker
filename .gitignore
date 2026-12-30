@@ -1,0 +1,7 @@
+﻿node_modules/
+proxy/
+ios/
+build/
+Payload/
+*.ipa
+.DS_Store
